@@ -12,3 +12,4 @@ This project demonstrates Git version control.
 
 ### Purpose
 To understand branching, commits and GitHub workflows.
+Updated project using GitHub Pull Request workflow.
